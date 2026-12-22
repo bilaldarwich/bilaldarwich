@@ -16,16 +16,19 @@ I build AI-powered systems that connect language models to real tools, applicati
 
 ## Selected engineering projects
 
-### AI Agent Ecosystem
-A Hermes-based multi-agent environment with specialized agents, persistent memory, scheduled workflows and MCP integrations across Linux, WSL and VPS infrastructure.
+### [AI Agent Ecosystem](https://github.com/bilaldarwich/ai-agent-ecosystem)
+A Hermes-based multi-agent environment with specialized agents, persistent memory, scheduled workflows and MCP integrations across Linux, WSL and VPS infrastructure. The public repository includes a selected Python release-reporting component and offline unit tests.
 
-### AI Audio Automation
-An AI-powered Ableton Live integration for inspecting sessions, interacting with tracks and devices, controlling audio parameters and streamlining production, mixing and mastering workflows. Currently in testing and development.
+### [AI Social Media Automation](https://github.com/bilaldarwich/ai-social-media-automation)
+A coordinated agent workflow for content operations and publishing, integrating Postiz, Docker and social platform APIs. The public sample includes a service-health probe and mock-based tests.
 
-### Social Media Automation
-A coordinated agent workflow for content operations and publishing, integrating Postiz, Docker and social platform APIs.
+### [Artex Codex Bridge](https://github.com/bilaldarwich/artex-codex-bridge)
+An experimental Go JSON-RPC adapter for the Codex app-server, demonstrating streaming, request-scoped tool callbacks and cancellation with offline protocol tests.
 
-Project repositories and technical documentation will be added as their source files are reviewed for safe public release.
+### [AI Audio Automation](https://github.com/bilaldarwich/ai-audio-automation)
+An AI-powered Ableton Live integration for inspecting sessions, interacting with tracks and devices, controlling audio parameters and streamlining production, mixing and mastering workflows. The public repository is a **documentation-only case study**; commercial source code remains private.
+
+These repositories showcase selected engineering work and clearly distinguish tested source samples, historical evidence and work in development.
 
 ## Training & certifications
 
