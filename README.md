@@ -41,3 +41,6 @@ Project repositories and technical documentation will be added as their source f
 - Design for maintainability, observability and human oversight.
 
 Open to AI automation, agentic AI engineering and AI integration opportunities.
+
+
+**Connect with me:** [LinkedIn](https://www.linkedin.com/in/bilaldarwich/)
